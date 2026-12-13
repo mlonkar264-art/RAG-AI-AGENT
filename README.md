@@ -106,6 +106,9 @@ activate the workflow to get a public chat URL.
 ### n8n workflow
 ![n8n rag model](n8n%20rag%20model.png)
 
+### Chatbot demo
+![Chatbot demo](chatbot.png)
+
 ### Supabase database
 ![Supabase](supabase.png)
 
