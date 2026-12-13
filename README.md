@@ -103,11 +103,11 @@ activate the workflow to get a public chat URL.
 - What is the admission process?
 
 ## Screenshots
-### Workflow
-![Workflow](docs/workflow.png)
+### n8n workflow
+![n8n rag model](n8n%20rag%20model.png)
 
-### Database
-![Database](docs/database.png)
+### Supabase database
+![Supabase](supabase.png)
 
 ## Future improvements
 - Add a system prompt so the agent only answers MMCOE-related questions
