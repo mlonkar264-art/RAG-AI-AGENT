@@ -103,12 +103,11 @@ activate the workflow to get a public chat URL.
 - What is the admission process?
 
 ## Screenshots
-Add screenshots to `docs/` and link them here:
-
-```markdown
+### Workflow
 ![Workflow](docs/workflow.png)
-![Chat demo](docs/chat-demo.png)
-```
+
+### Database
+![Database](docs/database.png)
 
 ## Future improvements
 - Add a system prompt so the agent only answers MMCOE-related questions
